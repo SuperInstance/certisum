@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+
+Prose-hygiene patch: reframe the gate-time blast-radius note in RESULTS.md as
+history and record that certisum 0.1.0 and 0.2.0 are now live on crates.io.
+Behavior-preserving: src/ and tests/ byte-identical to 0.2.0; no dependency,
+license, or lock-format change.
+
 ## 0.2.0
 
 Additive MXFP6 E2M3/E3M2 and MXFP8 E4M3/E5M2 block coverage through the

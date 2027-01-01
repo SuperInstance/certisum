@@ -135,3 +135,7 @@ as non-finite.
 - MXINT8 is not covered.
 
 `RESULTS.md` prints every measured rate with its denominator.
+
+## License
+
+MIT OR Apache-2.0, at your option. See `LICENSE-MIT` and `LICENSE-APACHE`.

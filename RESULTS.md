@@ -124,8 +124,9 @@ E4M3 sampler. The sampled finite-code mapping was left unchanged.
 - The fine grid can refuse a mathematically exact sum.
 - `determinism-cert` 0.2.0 requires `dyadic-exact ^0.1.0`, so the lock
   contains `dyadic-exact` 0.1.0 beside the direct `dyadic-exact` 0.2.0.
-- Blast radius: `certisum` 0.1.0 is unpublished, crates.io `certisum` is
-  404, and this tree has 0 consumers.
+- Blast radius (0.2.0 gate-time measurement): `certisum` 0.1.0 was not yet
+  published, crates.io `certisum` returned 404, and this tree had 0 consumers.
+  Subsequent publication: `certisum` 0.1.0 and 0.2.0 are now live on crates.io.
 
 ## Exactness boundary
 
