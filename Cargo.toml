@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.75"
 name = "certisum"
-version = "0.1.0"
+version = "0.2.0"
 build = false
 exclude = ["target"]
 autolib = false
@@ -21,16 +21,16 @@ autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "CPU-reference certificate for an exact FP4 reduction: a 16-element bare FP4 sum, an OCP MXFP4 accumulation, and a sha256 digest. Native exactness is claimed only against the named CPU reference when the exact bound holds."
+description = "CPU-reference certificate for an exact MX block reduction: MXFP4, MXFP6, and MXFP8 sums with a sha256 digest. Native exactness is claimed only against the named CPU reference when the exact bound holds."
 homepage = "https://crates.io/crates/certisum"
 documentation = "https://docs.rs/certisum"
 readme = "README.md"
 keywords = [
     "mxfp4",
-    "fp4",
+    "mxfp8",
+    "mxfp6",
     "exact-arithmetic",
     "certificates",
-    "determinism",
 ]
 categories = [
     "mathematics",
@@ -50,6 +50,10 @@ path = "examples/summary.rs"
 [[test]]
 name = "kills"
 path = "tests/kills.rs"
+
+[[test]]
+name = "wide"
+path = "tests/wide.rs"
 
 [dependencies.determinism-cert]
 version = "=0.2.0"

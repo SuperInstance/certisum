@@ -1,108 +1,109 @@
-ROOTGATE certisum msrv=1.75.0 feat=none src=/home/proart/tmp/wt-grok6-certisum/.research-cache/rnd/certisum/certisum
+ROOTGATE certisum msrv=1.75.0 feat=none src=/home/proart/tmp/wt-grok6-certisum-mx/.research-cache/rnd/certisum/certisum
 --- prereg sidecars
+PRE-REGISTRATION-0.2.0.md: OK
 PRE-REGISTRATION.md: OK
 --- prereg md hashes
+2fa2b0989b7350d33d05a898edfb67961fcfc332db804df9fa0854daef8cc4f2  PRE-REGISTRATION-0.2.0.md
 19b2352226059b761a88d98ae60424ee79aa507e2d6453b465e092e79f6b1e63  PRE-REGISTRATION.md
 === stable_test
-   Compiling honest-core v0.1.2
-   Compiling interval-core v0.1.4
-   Compiling determinism-cert v0.1.4
-   Compiling fidelity-cert v0.1.2
-   Compiling dyadic-exact v0.1.0
-   Compiling determinism-cert v0.2.0
-   Compiling integer-island-cert v0.1.0
-   Compiling float-rounding-cert v0.2.0
-   Compiling dyadic-exact v0.2.0
-   Compiling certisum v0.1.0 (/home/proart/tmp/rootgate/certisum)
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.68s
-     Running unittests src/lib.rs (target/debug/deps/certisum-dd6c9fd28538eb21)
+   Compiling certisum v0.2.0 (/home/proart/tmp/rootgate/certisum)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.25s
+     Running unittests src/lib.rs (target/debug/deps/certisum-9fef5c61a551ca95)
 
 running 0 tests
 
 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
-     Running tests/kills.rs (target/debug/deps/kills-1feef20e9846d709)
+     Running tests/kills.rs (target/debug/deps/kills-409466d6ae899d34)
 
 running 11 tests
 test k1_e2m1_codes_match_oracle_table ... ok
 test k1_ue8m0_finite_scales ... ok
-test k2_planted_changes_move_digest ... ok
 test k3_nan_scale_refused ... ok
-test refuses_code_above_15 ... ok
+test k2_planted_changes_move_digest ... ok
 test k3_out_of_bound_refused ... ok
+test refuses_code_above_15 ... ok
 test k1_single_products_match_oracle ... ok
 test k1_seeded_mxfp4_k32_and_windows ... ok
 test k1_seeded_bare16_and_order ... ok
 test k1_length2_reductions_exhaustive ... ok
 test k4_pinned_controls_and_envelope ... ok
 
-test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.00s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.51s
+
+     Running tests/wide.rs (target/debug/deps/wide-00b4e05b644bc9d9)
+
+running 6 tests
+test k1_heterogeneous_fixture_matches_oracle ... ok
+test k1_decode_matches_independent_oracle ... ok
+test k2_planted_scale_changes_digest ... ok
+test k3_bound_classes ... ok
+test k0_mxfp4_path_byte_identical_and_golden ... ok
+test k1_seeded_reductions_match_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
 
    Doc-tests certisum
 
-running 2 tests
-test src/lib.rs - ReadmeDoctests (line 99) ... ok
-test src/lib.rs - ReadmeDoctests (line 72) ... ok
+running 3 tests
+test src/lib.rs - ReadmeDoctests (line 95) ... ok
+test src/lib.rs - ReadmeDoctests (line 122) ... ok
+test src/lib.rs - ReadmeDoctests (line 151) ... ok
 
-test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
 
 stable_test_EXIT=0
 === msrv_test
-   Compiling honest-core v0.1.2
-   Compiling determinism-cert v0.1.4
-   Compiling interval-core v0.1.4
-   Compiling fidelity-cert v0.1.2
-   Compiling dyadic-exact v0.1.0
-   Compiling determinism-cert v0.2.0
-   Compiling float-rounding-cert v0.2.0
-   Compiling integer-island-cert v0.1.0
-   Compiling dyadic-exact v0.2.0
-   Compiling certisum v0.1.0 (/home/proart/tmp/rootgate/certisum)
-    Finished test [unoptimized + debuginfo] target(s) in 3.93s
-     Running unittests src/lib.rs (target/debug/deps/certisum-df198d35553e53f2)
+   Compiling certisum v0.2.0 (/home/proart/tmp/rootgate/certisum)
+    Finished test [unoptimized + debuginfo] target(s) in 2.18s
+     Running unittests src/lib.rs (target/debug/deps/certisum-2a67776f5d2c4b53)
 
 running 0 tests
 
 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
-     Running tests/kills.rs (target/debug/deps/kills-fb5b90b4b1436af3)
+     Running tests/kills.rs (target/debug/deps/kills-2f8f20a6adc03323)
 
 running 11 tests
 test k1_e2m1_codes_match_oracle_table ... ok
-test k1_ue8m0_finite_scales ... ok
-test k3_nan_scale_refused ... ok
 test k2_planted_changes_move_digest ... ok
-test refuses_code_above_15 ... ok
+test k3_nan_scale_refused ... ok
+test k1_ue8m0_finite_scales ... ok
 test k3_out_of_bound_refused ... ok
+test refuses_code_above_15 ... ok
 test k1_single_products_match_oracle ... ok
 test k1_seeded_mxfp4_k32_and_windows ... ok
 test k1_seeded_bare16_and_order ... ok
 test k1_length2_reductions_exhaustive ... ok
 test k4_pinned_controls_and_envelope ... ok
 
-test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.63s
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.23s
+
+     Running tests/wide.rs (target/debug/deps/wide-37e12dc7678292c4)
+
+running 6 tests
+test k1_decode_matches_independent_oracle ... ok
+test k3_bound_classes ... ok
+test k1_heterogeneous_fixture_matches_oracle ... ok
+test k2_planted_scale_changes_digest ... ok
+test k0_mxfp4_path_byte_identical_and_golden ... ok
+test k1_seeded_reductions_match_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
 
    Doc-tests certisum
 
-running 2 tests
-test src/lib.rs - ReadmeDoctests (line 72) ... ok
-test src/lib.rs - ReadmeDoctests (line 99) ... ok
+running 3 tests
+test src/lib.rs - ReadmeDoctests (line 122) ... ok
+test src/lib.rs - ReadmeDoctests (line 95) ... ok
+test src/lib.rs - ReadmeDoctests (line 151) ... ok
 
-test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
 
 msrv_test_EXIT=0
 === clippy1101
-    Checking determinism-cert v0.1.4
-    Checking interval-core v0.1.4
-    Checking honest-core v0.1.2
-    Checking fidelity-cert v0.1.2
-    Checking dyadic-exact v0.1.0
-    Checking float-rounding-cert v0.2.0
-    Checking determinism-cert v0.2.0
-    Checking integer-island-cert v0.1.0
-    Checking dyadic-exact v0.2.0
-    Checking certisum v0.1.0 (/home/proart/tmp/rootgate/certisum)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.94s
+    Checking certisum v0.2.0 (/home/proart/tmp/rootgate/certisum)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s
 clippy1101_EXIT=0
 === fmt
 fmt_EXIT=0
